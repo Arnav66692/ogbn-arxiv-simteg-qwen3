@@ -1,0 +1,30 @@
+{
+  "ensemble": "runs/final/ensemble.json",
+  "ensemble_sha256": "042defb65510e42e02fd3f918ee37aae73bafeb55fde35e3d61a49a85d8a7248",
+  "decisions": [
+    {
+      "dir": "runs/final/qwen3-4b",
+      "view": "data/qwen3-4b/x_embs.pt",
+      "gain_mean": 0.31746031746031855,
+      "gain_std": 0.08013777924887798,
+      "bar": 0.15,
+      "kept": true
+    },
+    {
+      "dir": "runs/final/qwen3-0.6b-lora",
+      "view": "data/qwen3-0.6b-lora/x_embs.pt",
+      "gain_mean": 0.14966945199503257,
+      "gain_std": 0.061679723335566754,
+      "bar": 0.1,
+      "kept": true
+    },
+    {
+      "dir": "data/qwen3-0.6b-lora/logits.pt",
+      "view": null,
+      "gain_mean": 0.051008423101445155,
+      "gain_std": 0.021965726292620436,
+      "bar": 0.1,
+      "kept": false
+    }
+  ]
+}
